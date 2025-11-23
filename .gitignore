@@ -1,0 +1,11 @@
+# Pastas
+node_modules/
+
+# Arquivos de log
+logs/
+*.log
+npm-debug.log*
+
+# Dependências
+dist/
+package-lock.json
